@@ -1,9 +1,3 @@
-"""
-    Project Name: GUI based Calculator
-    Created by: Aryan R. Bhatt
-    Github: aryan-nxt
-    EdX: aryan_095
-"""
 from tkinter import *
 from PIL import Image, ImageTk, ImageSequence
 
